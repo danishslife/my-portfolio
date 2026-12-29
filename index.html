@@ -3,420 +3,566 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Danish Abdullah | Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Danish Abdullah is a full-stack developer and University of South Florida computer science graduate building web apps with React, TypeScript, Node.js, MongoDB, and PostgreSQL."
+    />
+    <meta name="theme-color" content="#10291f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://danishabdullah.online/" />
+    <meta property="og:title" content="Danish Abdullah | Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack web apps built with React, TypeScript, and Node.js."
+    />
+    <meta
+      property="og:image"
+      content="https://danishabdullah.online/assets/profile-picture-2.png.jpeg"
+    />
+    <link rel="canonical" href="https://danishabdullah.online/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310291f'/%3E%3Cpath d='M10 7h5.5a9 9 0 0 1 0 18H10z' fill='%23ff6ba3'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Instrument+Sans:wght@400..600&display=swap"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
-    <nav id="desktop-nav">
-      <div class="logo">Danish Abdullah</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav id="hamburger-nav">
-      <div class="logo">Danish Abdullah</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
+    <header class="site-header">
+      <a class="site-name" href="#top">Danish Abdullah</a>
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-    <section id="profile">
-      <div class="section__pic-container">
-        <img
-          src="./assets/profile-picture-2.png.jpeg"
-          alt="My Profile Picture"
-        />
-      </div>
-
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Danish Abdullah</h1>
-        <p class="section__text__p2">Software Engineer</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/Abdullah_Danish_Resume.docx')"
-          >
-            Resume
-          </button>
-          <button
-            class="btn btn-color-1"
-            onclick="location.href = './#contact'"
-          >
-            Contact
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn Profile"
-            class="icon"
-            onclick="
-              location.href = 'https://www.linkedin.com/in/danish-abdullahh'
-            "
-          />
-          <img
-            src="./assets/github.png"
-            alt="My GitHub Profile"
-            class="icon"
-            onclick="location.href = 'https://github.com/danishslife'"
-          />
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <p class="section__text__p1">Get to know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-me-image.png.jpeg"
-            alt="About Me Image"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience Icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>
-                1 Year <br />
-                Software Engineer
-              </p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Experience Icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>
-                University of South Florida <br />
-                Bachelor of Science in Computer Science
-              </p>
-            </div>
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-text">
+          <h1>Danish Abdullah</h1>
+          <p class="hero-role">Full-Stack Developer</p>
+          <p class="hero-lead">
+            I build web apps end to end with React, TypeScript, and Node.js.
+          </p>
+          <div class="actions">
+            <a class="button button-primary" href="#projects">See my projects</a>
+            <a
+              class="button button-outline"
+              href="./assets/Danish_Abdullah_Resume.pdf"
+              target="_blank"
+              rel="noopener"
+              >Resume (PDF)</a
+            >
           </div>
-          <div class="text-container">
+          <div class="hero-meta">
+            <ul class="social">
+              <li>
+                <a
+                  href="https://github.com/danishslife"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                >
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/danish-abdullahh/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="LinkedIn"
+                >
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                    />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:danishslife@gmail.com" aria-label="Email">
+                  <svg
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="0.75" y="2.5" width="14.5" height="11" rx="1.5" />
+                    <path d="m1.25 4 6.75 5 6.75-5" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+            <p>Tampa, FL, open to relocation</p>
+          </div>
+        </div>
+        <img
+          class="hero-photo"
+          src="./assets/portrait-mountain.webp"
+          width="1000"
+          height="1024"
+          alt="Danish Abdullah leaning on a wooden fence in front of a green lake and mountainside"
+          fetchpriority="high"
+        />
+      </section>
+
+      <section class="section split" id="about">
+        <h2>About</h2>
+        <div class="about">
+          <p>
+            Hi, I'm Danish, a full-stack developer and 2026 computer science
+            graduate from the University of South Florida. Most of what I build
+            uses <strong>React, TypeScript, and Node.js</strong>, with MongoDB
+            or PostgreSQL behind it.
+          </p>
+          <p>
+            If you only look at one project, make it my
+            <a href="#arcgis-map">map of U.S. colleges</a>, where you can
+            combine filters, draw an area to search, and save the schools you
+            like. I've also built a <a href="#fitness-tracker">workout logger</a>
+            and a <a href="#bitebasket">recipe-sharing app</a>, and all three
+            are live.
+          </p>
+          <p>
+            At USF, I spent three years working in campus housing, where I led
+            hiring, training, and scheduling for
+            <strong>100+ student employees</strong>.
+          </p>
+          <p>
+            Now I'm looking for a full-stack or software engineering role, in
+            Tampa or anywhere else. If that sounds like your team,
+            <a href="mailto:danishslife@gmail.com">send me an email</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <h2>Projects</h2>
+
+        <article class="project" id="arcgis-map">
+          <a
+            class="project-shot"
+            href="https://arc-gis-client.vercel.app/"
+            target="_blank"
+            rel="noopener"
+          >
+            <img
+              src="./assets/project-arcgis-map.webp"
+              width="1440"
+              height="900"
+              alt="ArcGIS University Map showing colleges across the United States as points on a map"
+            />
+          </a>
+          <div class="project-text">
+            <h3>ArcGIS University Map</h3>
             <p>
-              I'm a software engineer with a passion for building web
-              applications and mobile apps. I'm a quick learner and I'm always
-              looking to improve my skills.
+              An interactive map of U.S. colleges and universities, built on an
+              Esri ArcGIS feature layer.
+            </p>
+            <ul>
+              <li>
+                Nine combinable filters compile into a single SQL query and sync
+                to the URL, so any view can be shared or bookmarked.
+              </li>
+              <li>
+                Draw-to-search lists the institutions inside any area you
+                sketch, with the true total even past the service's 2,000-record
+                cap.
+              </li>
+              <li>
+                Logged-out users can save a school: the pending save finishes
+                after sign-in, and repeat clicks never create duplicates.
+              </li>
+            </ul>
+            <ul class="tags" aria-label="Built with">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>ArcGIS Maps SDK</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>MUI</li>
+              <li>Vercel</li>
+            </ul>
+            <p class="links">
+              <a
+                href="https://arc-gis-client.vercel.app/"
+                target="_blank"
+                rel="noopener"
+                aria-label="ArcGIS University Map live site"
+                >Live site</a
+              >
+              <a
+                href="https://github.com/danishslife/ArcGis"
+                target="_blank"
+                rel="noopener"
+                aria-label="ArcGIS University Map code on GitHub"
+                >GitHub</a
+              >
             </p>
           </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href = './#experience'"
-      />
-    </section>
+        </article>
 
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Typescript</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Javascript</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>React</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C/C++</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>PostgresSQL</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Node JS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Express JS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience Icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href = './#projects'"
-      />
-    </section>
-
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
+        <article class="project" id="fitness-tracker">
+          <a
+            class="project-shot"
+            href="https://fitness-tracker-delta-mauve.vercel.app/"
+            target="_blank"
+            rel="noopener"
+          >
             <img
-              src="./assets/project-1.png"
-              alt="Project 1"
-              class="project-img"
+              src="./assets/project-fitness-tracker.webp"
+              width="1440"
+              height="900"
+              loading="lazy"
+              alt="Fitness Tracker login screen over a photo of a gym"
             />
-            <h2 class="experience-sub-title project-title">Bite Basket</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="
-                  window.open(
-                    'https://github.com/danishslife/Bite-basket',
-                    '_blank',
-                  )
-                "
+          </a>
+          <div class="project-text">
+            <h3>Fitness Tracker</h3>
+            <p>
+              A workout logger: pick a day on the calendar, log weight and reps,
+              and review each day's sets by exercise.
+            </p>
+            <ul>
+              <li>
+                A catalog of 65+ exercises organized by muscle group, plus
+                custom exercises for each user.
+              </li>
+              <li>
+                Migrated the backend from MongoDB to PostgreSQL with TypeORM,
+                using foreign keys and cascading deletes.
+              </li>
+              <li>
+                Case-insensitive partial unique indexes keep catalog names
+                unique globally and custom names unique per user.
+              </li>
+            </ul>
+            <ul class="tags" aria-label="Built with">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>MUI</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>PostgreSQL</li>
+              <li>TypeORM</li>
+              <li>JWT</li>
+              <li>Vercel</li>
+              <li>Railway</li>
+            </ul>
+            <p class="links">
+              <a
+                href="https://fitness-tracker-delta-mauve.vercel.app/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Fitness Tracker live site"
+                >Live site</a
               >
-                GitHub
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="
-                  window.open(
-                    'https://danishslife.github.io/Bite-basket/',
-                    '_blank',
-                  )
-                "
+              <a
+                href="https://github.com/danishslife/Fitness-tracker"
+                target="_blank"
+                rel="noopener"
+                aria-label="Fitness Tracker code on GitHub"
+                >GitHub</a
               >
-                Live Demo
-              </button>
-            </div>
+            </p>
           </div>
-          <div class="details-container color-container">
-            <img
-              src="./assets/project-2.png"
-              alt="Project 2"
-              class="project-img"
-            />
-            <h2 class="experience-sub-title project-title">Chef Claude</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="
-                  window.open(
-                    'https://github.com/danishslife/Chef-Claude',
-                    '_blank',
-                  )
-                "
-              >
-                GitHub
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="
-                  window.open(
-                    'https://chef-claude-topaz-tau.vercel.app/',
-                    '_blank',
-                  )
-                "
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <img
-              src="./assets/project-3.png"
-              alt="Project 3"
-              class="project-img"
-            />
-            <h2 class="experience-sub-title project-title">Prepped</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="
-                  window.open('https://github.com/danishslife/prepd', '_blank')
-                "
-              >
-                GitHub
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="
-                  window.open('https://prepd-theta.vercel.app/', '_blank')
-                "
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href = './#contact'"
-      />
-    </section>
+        </article>
 
-    <section id="contact">
-      <p class="section__text__p1">Get in touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email Icon"
-            class="icon contact-icon email-icon"
-          />
-          <p>
-            <a href="mailto:danishslife@gmail.com">danishslife@gmail.com</a>
-          </p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn Icon"
-            class="icon contact-icon"
-          />
-          <p>
-            <a href="https://www.linkedin.com/in/danish-abdullahh">LinkedIn</a>
-          </p>
-        </div>
-      </div>
-    </section>
+        <article class="project" id="bitebasket">
+          <a
+            class="project-shot"
+            href="https://bite-basket-iota.vercel.app/"
+            target="_blank"
+            rel="noopener"
+          >
+            <img
+              src="./assets/project-bitebasket.webp"
+              width="1440"
+              height="900"
+              loading="lazy"
+              alt="BiteBasket recipe page with a grid of dishes, cooking times, and difficulty"
+            />
+          </a>
+          <div class="project-text">
+            <h3>BiteBasket</h3>
+            <p>
+              A recipe platform where people post, edit, and bookmark recipes.
+            </p>
+            <ul>
+              <li>
+                REST API for recipes and bookmarks, with edits and deletes
+                limited to each recipe's author.
+              </li>
+              <li>
+                Recipe form with add and remove fields for ingredients and
+                instructions, and a live image preview.
+              </li>
+              <li>
+                Cross-site sessions between Vercel and Railway using secure
+                httpOnly JWT cookies and credentialed CORS.
+              </li>
+            </ul>
+            <ul class="tags" aria-label="Built with">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>JWT</li>
+              <li>Vercel</li>
+              <li>Railway</li>
+            </ul>
+            <p class="links">
+              <a
+                href="https://bite-basket-iota.vercel.app/"
+                target="_blank"
+                rel="noopener"
+                aria-label="BiteBasket live site"
+                >Live site</a
+              >
+              <a
+                href="https://github.com/danishslife/Bite-basket"
+                target="_blank"
+                rel="noopener"
+                aria-label="BiteBasket code on GitHub"
+                >GitHub</a
+              >
+            </p>
+          </div>
+        </article>
 
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+        <div class="earlier">
+          <h3>Earlier AI projects</h3>
+          <ul>
+            <li>
+              <span
+                ><strong>Chef Claude</strong> turns the ingredients you have into
+                a recipe.</span
+              >
+              <span class="links">
+                <a
+                  href="https://chef-claude-topaz-tau.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Chef Claude live site"
+                  >Live site</a
+                >
+                <a
+                  href="https://github.com/danishslife/Chef-Claude"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Chef Claude code on GitHub"
+                  >GitHub</a
+                >
+              </span>
+            </li>
+            <li>
+              <span
+                ><strong>Prepd</strong> covers meal planning and food
+                ordering.</span
+              >
+              <span class="links">
+                <a
+                  href="https://prepd-theta.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Prepd live site"
+                  >Live site</a
+                >
+                <a
+                  href="https://github.com/danishslife/prepd"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Prepd code on GitHub"
+                  >GitHub</a
+                >
+              </span>
+            </li>
           </ul>
         </div>
-      </nav>
-      <p>Copyright © 2026 Danish Abdullah. All rights reserved.</p>
+      </section>
+
+      <section class="section split" id="skills">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div>
+            <dt>Frontend</dt>
+            <dd>
+              <ul class="tags">
+                <li>React.js</li>
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Tailwind CSS</li>
+                <li>MUI</li>
+                <li>ArcGIS Maps SDK for JavaScript</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Backend</dt>
+            <dd>
+              <ul class="tags">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>Flask</li>
+                <li>Python</li>
+                <li>REST APIs</li>
+                <li>MongoDB</li>
+                <li>PostgreSQL</li>
+                <li>TypeORM</li>
+                <li>MySQL</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>AI tools</dt>
+            <dd>
+              <ul class="tags">
+                <li>Cursor</li>
+                <li>GitHub Copilot</li>
+                <li>Claude Code</li>
+                <li>Anthropic API</li>
+                <li>Google Gemini API</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Tools and platforms</dt>
+            <dd>
+              <ul class="tags">
+                <li>Git</li>
+                <li>Vercel</li>
+                <li>Railway</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section split" id="education">
+        <h2>Education</h2>
+        <article class="role">
+          <h3>Bachelor of Science in Computer Science</h3>
+          <p class="role-meta">
+            University of South Florida, Tampa, FL<br />
+            Aug 2022 – May 2026
+          </p>
+          <p>GPA 3.65</p>
+        </article>
+      </section>
+
+      <section class="section split" id="experience">
+        <h2>Experience</h2>
+        <div>
+          <article class="role">
+            <h3>Student Operations Assistant</h3>
+            <p class="role-meta">
+              USF Housing &amp; Residential Education, Tampa, FL<br />
+              Apr 2024 – May 2026
+            </p>
+            <ul>
+              <li>
+                Provided technical support for front-desk workstations across 4
+                residence halls, from Windows installs and updates to printer
+                and network issues.
+              </li>
+              <li>
+                Led recruitment, onboarding, training, evaluation, and
+                scheduling for 100+ student employees.
+              </li>
+              <li>
+                Partnered with upper management to design 5 policies that
+                improved training compliance and employee performance.
+              </li>
+              <li>
+                Resolved employee, student, and family grievances and flagged
+                policy inefficiencies early, cutting complaints by 70%.
+              </li>
+            </ul>
+          </article>
+          <article class="role">
+            <h3>Housing Services Clerk</h3>
+            <p class="role-meta">
+              USF Housing &amp; Residential Education, Tampa, FL<br />
+              May 2023 – Apr 2024
+            </p>
+            <ul>
+              <li>
+                Served 200+ residents daily as the front desk's primary point of
+                contact.
+              </li>
+              <li>
+                Managed confidential resident records and package distribution
+                in line with data security requirements.
+              </li>
+              <li>
+                Traced missing packages through StarRez logs to find where the
+                record and the physical delivery diverged.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="contact" id="contact">
+      <h2>Let's talk</h2>
+      <p>
+        If you're hiring a developer or have a question about my work, email is
+        the best way to reach me.
+      </p>
+      <a class="contact-email" href="mailto:danishslife@gmail.com"
+        >danishslife@gmail.com</a
+      >
+      <p class="links">
+        <a
+          href="https://www.linkedin.com/in/danish-abdullahh/"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+        <a href="https://github.com/danishslife" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <a
+          href="./assets/Danish_Abdullah_Resume.pdf"
+          target="_blank"
+          rel="noopener"
+          >Resume (PDF)</a
+        >
+      </p>
+      <p class="copyright">© 2026 Danish Abdullah</p>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
